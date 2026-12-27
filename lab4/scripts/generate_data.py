@@ -1,0 +1,56 @@
+"""Script for generation of artificial datasets."""
+import argparse
+import os
+import pickle
+import random
+from typing import List
+from typing import Tuple
+
+# y = TRUE_SLOPE * x + TRUE_INTERCEPT + szum gaussowski
+TRUE_SLOPE = 2.0
+TRUE_INTERCEPT = 5.0
+NOISE_STD = 1.0
+X_RANGE = (-100.0, 100.0)
+
+
+def get_args() -> argparse.Namespace:
+    """Parses script arguments."""
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--num-samples",
+        required=True,
+        help="Number of samples to generate",
+        type=int,
+    )
+    parser.add_argument(
+        "--out-dir",
+        required=True,
+        help="Name of directory to save generated data",
+        type=str,
+    )
+
+    return parser.parse_args()
+
+
+def generate_data(num_samples: int) -> Tuple[List[float], List[float]]:
+    """Generated X, y with given number of data samples."""
+    X = [random.uniform(*X_RANGE) for _ in range(num_samples)]
+    y = [TRUE_SLOPE * x + TRUE_INTERCEPT + random.gauss(0, NOISE_STD) for x in X]
+    return X, y
+
+
+def main() -> None:
+    """Runs script."""
+    args = get_args()
+    X, y = generate_data(args.num_samples)
+
+    os.makedirs(args.out_dir, exist_ok=True)
+    out_path = os.path.join(args.out_dir, f"{args.num_samples}.pkl")
+    with open(out_path, "wb") as f:
+        pickle.dump((X, y), f)
+
+    print(f"Zapisano {args.num_samples} probek do {out_path}")
+
+
+if __name__ == "__main__":
+    main()

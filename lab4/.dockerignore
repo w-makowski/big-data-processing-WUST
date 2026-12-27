@@ -1,0 +1,15 @@
+data/
+__pycache__/
+*.pyc
+.tox
+
+
+.git/
+.venv/
+.python-version
+pyproject.toml
+uv.lock
+lab4.egg-info/
+.pytest_cache/
+main.py
+README.md
