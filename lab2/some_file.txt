@@ -1,0 +1,14 @@
+Vim (skrót od ang. vi improved) – wieloplatformowy klon edytora tekstu vi, 
+napisany przez holenderskiego programistę Brama Moolenaara[w innych językach]. 
+Vim należy do grupy wolnego oprogramowania o otwartym kodzie źródłowym. 
+Pierwsza wersja została wydana w 1991 roku.
+
+Vim wydawany jest na własnej licencji typu charityware, kompatybilnej z GPL. 
+Choć Vim jest programem w pełni darmowym, twórcy oprogramowania w prośbie o wsparcie 
+ich misji zachęcają do opcjonalnej wpłaty na konkretny cel charytatywny. 
+Poprzednio była to fundacja ICCF Holland[w innych językach] skupiająca się na pomocy 
+dzieciom w Ugandzie, której założycielem był sam twórca i główny deweloper programu. 
+Okoła dwa lata po śmierci Brama Moolenaara fundacja została rozwiązana, a na stronie 
+fundacji[1] oraz programu pojawiła się informacja, że wszystkie zebrane środki oraz 
+przyszłe wpłaty darczynców mają być kierowane na konto siostrzanej fundacji 
+Kuwasha International Development Society.

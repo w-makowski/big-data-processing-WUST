@@ -1,0 +1,12 @@
+services:
+  host-src:
+    build: .
+    container_name: lab2-host-src
+    ports:
+      - "2201:22"
+
+  host-dst:
+    build: .
+    container_name: lab2-host-dst
+    ports:
+      - "2202:22"
