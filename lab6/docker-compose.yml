@@ -1,0 +1,37 @@
+services:
+  spark-master:
+    image: apache/spark:4.0.2-python3
+    container_name: spark-master
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master
+    ports:
+      - "7077:7077"
+      - "8080:8080"
+
+  spark-worker:
+    image: apache/spark:4.0.2-python3
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
+    depends_on:
+      - spark-master
+    environment:
+      - SPARK_WORKER_MEMORY=2G
+      - SPARK_WORKER_CORES=1
+    deploy:
+      replicas: 3
+    volumes:
+      - ./data:/app/data
+
+  spark-app:
+    image: apache/spark:4.0.2-python3
+    container_name: spark-app
+    depends_on:
+      - spark-master
+      - spark-worker
+    environment:
+      - STRING_MIN_LENGTH=5
+      - STRING_MAX_LENGTH=20
+    ports:
+      - "4040:4040"
+    volumes:
+      - .:/app
+    entrypoint: ["/opt/spark/bin/spark-submit", "--master", "spark://spark-master:7077"]
+    command: ["/app/main.py"]
