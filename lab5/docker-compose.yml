@@ -1,0 +1,7 @@
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: lab5_rabbitmq
+    ports:
+      - "5672:5672"    # port AMQP (komunikacja Celery <-> broker)
+      - "15672:15672"  # panel webowy RabbitMQ (http://localhost:15672, login: guest/guest)

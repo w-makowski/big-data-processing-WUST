@@ -1,0 +1,4 @@
+celery
+requests
+beautifulsoup4
+flower
