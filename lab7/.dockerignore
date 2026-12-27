@@ -1,0 +1,4 @@
+# do budowy obrazu wysyłamy tylko requirements.txt (Dockerfile jest wysyłany zawsze);
+# dzięki temu .venv i data/ (setki MB) nie trafiają do kontekstu builda
+*
+!requirements.txt

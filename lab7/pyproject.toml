@@ -1,0 +1,12 @@
+[project]
+name = "lab7"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "apache-flink==2.2.1",
+]
+
+# apache-beam (zależność PyFlinka) nie ma kół dla macOS arm64 -> uv buduje go ze źródeł,
+# a jego setup.py wymaga pkg_resources, którego nowy setuptools już nie zawiera
+[tool.uv.extra-build-dependencies]
+apache-beam = ["setuptools<81"]

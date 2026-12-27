@@ -1,0 +1,43 @@
+services:
+  jobmanager:
+    build: .
+    image: lab7-flink:2.2.1
+    # PyPI nie ma wheels PyFlinka dla Linux arm64 -> na Macu wymuszamy amd64
+    # (Docker Desktop emuluje)
+    platform: linux/amd64
+    command: jobmanager
+    ports:
+      - "8081:8081"
+    # python.fn-execution.bundle.size: paczka Pythona kończy się co 10 elementów wejściowych,
+    # inaczej wyniki całego wejścia zalegają w pamięci JVM
+    environment:
+      - |
+        FLINK_PROPERTIES=
+        jobmanager.rpc.address: jobmanager
+        execution.batch.adaptive.auto-parallelism.enabled: false
+        python.fn-execution.bundle.size: 10
+        heartbeat.timeout: 120000
+      - STRING_MIN_LENGTH=5
+      - STRING_MAX_LENGTH=20
+    volumes:
+      - .:/app:ro
+      - ./data:/app/data
+
+  taskmanager:
+    build: .
+    image: lab7-flink:2.2.1
+    platform: linux/amd64
+    command: taskmanager
+    depends_on:
+      - jobmanager
+    environment:
+      - |
+        FLINK_PROPERTIES=
+        jobmanager.rpc.address: jobmanager
+        python.fn-execution.bundle.size: 10
+        heartbeat.timeout: 120000
+        taskmanager.numberOfTaskSlots: 4
+        taskmanager.memory.process.size: 4g
+        taskmanager.memory.task.off-heap.size: 512m
+    volumes:
+      - ./data:/app/data
