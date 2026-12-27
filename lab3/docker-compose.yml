@@ -1,0 +1,37 @@
+services:
+  content:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    networks:
+      - lab3-net
+
+  load-balancer:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    depends_on:
+      - content
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx-lb.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - lab3-net
+
+  checker:
+    image: curlimages/curl:8.10.1
+    restart: unless-stopped
+    depends_on:
+      - load-balancer
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        while true; do
+          curl -sf http://load-balancer:80 > /dev/null && echo "$(date): load-balancer OK" || echo "$(date): load-balancer NIEDOSTĘPNY"
+          sleep 5
+        done
+    networks:
+      - lab3-net
+
+networks:
+  lab3-net:
+    driver: bridge
