@@ -1,0 +1,36 @@
+{{- if .Values.renderJobs }}
+# Etap 0: przygotowanie danych i partycji na PVC (raz na zbiór).
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: prepare-{{ .Values.pipeline.dataset }}
+  labels:
+    {{- include "sentiment.labels" . | nindent 4 }}
+    app.kubernetes.io/component: prepare
+spec:
+  backoffLimit: 2
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: {{ .Chart.Name }}
+        app.kubernetes.io/instance: {{ .Release.Name }}
+        app.kubernetes.io/component: prepare
+    spec:
+      restartPolicy: Never
+      securityContext:
+        runAsNonRoot: true
+      containers:
+        - name: prepare
+          command: ["python", "prepare.py"]
+          {{- include "sentiment.pipelineImage" . | nindent 10 }}
+          env:
+            - {name: DATASET, value: {{ .Values.pipeline.dataset | quote }}}
+            - {name: SOURCE, value: {{ .Values.pipeline.source | quote }}}
+            - {name: PARTITIONS, value: {{ .Values.pipeline.partitions | quote }}}
+            - {name: AMAZON_CATEGORIES, value: {{ .Values.pipeline.amazon.categories | quote }}}
+            - {name: PER_CATEGORY, value: {{ .Values.pipeline.amazon.perCategory | quote }}}
+            - {name: SEED, value: {{ .Values.pipeline.amazon.seed | quote }}}
+          resources:
+            {{- toYaml .Values.pipeline.prepareResources | nindent 12 }}
+      {{- include "sentiment.dataVolume" . | nindent 6 }}
+{{- end }}

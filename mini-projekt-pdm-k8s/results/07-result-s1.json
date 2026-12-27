@@ -1,0 +1,107 @@
+{
+  "counts": {
+    "categories": {
+      "Books": {
+        "agree": 7,
+        "negative": 2,
+        "neutral": 2,
+        "positive": 4,
+        "rating_positive": 5,
+        "valid": 8
+      },
+      "Electronics": {
+        "agree": 5,
+        "negative": 3,
+        "neutral": 1,
+        "positive": 2,
+        "rating_positive": 3,
+        "valid": 6
+      },
+      "Gift_Cards": {
+        "agree": 2,
+        "negative": 1,
+        "neutral": 1,
+        "positive": 1,
+        "rating_positive": 2,
+        "valid": 3
+      }
+    },
+    "invalid": {
+      "by_reason": {
+        "bad_rating": 1,
+        "empty_text": 1,
+        "invalid_json": 1,
+        "missing_category": 1,
+        "missing_text": 1
+      },
+      "total": 5
+    }
+  },
+  "dataset": "sample-p4",
+  "generated_at": "2026-12-27T18:50:03Z",
+  "max_concurrency": 2,
+  "model": "vaderSentiment==3.3.2 (leksykon VADER, Hutto & Gilbert 2014)",
+  "overall_positive_share": 0.4118,
+  "partitions": 4,
+  "question": "Jaki odsetek recenzji model klasyfikuje jako pozytywne w każdej kategorii?",
+  "records": {
+    "invalid": 5,
+    "read": 22,
+    "valid": 17
+  },
+  "result_sha256": "113fd1acf7236b4618b991047fdeb1183ab17a90b25df2f95287b774e0e0f08e",
+  "run_id": "s1",
+  "summary": {
+    "Books": {
+      "agreement_with_rating": 0.875,
+      "negative_share": 0.25,
+      "neutral_share": 0.25,
+      "positive_share": 0.5,
+      "rating_positive_share": 0.625,
+      "reviews": 8
+    },
+    "Electronics": {
+      "agreement_with_rating": 0.8333,
+      "negative_share": 0.5,
+      "neutral_share": 0.1667,
+      "positive_share": 0.3333,
+      "rating_positive_share": 0.5,
+      "reviews": 6
+    },
+    "Gift_Cards": {
+      "agreement_with_rating": 0.6667,
+      "negative_share": 0.3333,
+      "neutral_share": 0.3333,
+      "positive_share": 0.3333,
+      "rating_positive_share": 0.6667,
+      "reviews": 3
+    }
+  },
+  "work_span_seconds": 3.26,
+  "workers": [
+    {
+      "partition": 0,
+      "pod": "process-s1-0",
+      "records": 5,
+      "seconds": 0.0
+    },
+    {
+      "partition": 1,
+      "pod": "process-s1-1",
+      "records": 6,
+      "seconds": 0.0
+    },
+    {
+      "partition": 2,
+      "pod": "process-s1-2",
+      "records": 5,
+      "seconds": 0.0
+    },
+    {
+      "partition": 3,
+      "pod": "process-s1-3",
+      "records": 6,
+      "seconds": 0.0
+    }
+  ]
+}

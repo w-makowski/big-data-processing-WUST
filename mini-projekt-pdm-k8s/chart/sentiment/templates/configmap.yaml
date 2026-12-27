@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "sentiment.fullname" . }}-config
+  labels:
+    {{- include "sentiment.labels" . | nindent 4 }}
+data:
+  DATA_DIR: {{ .Values.config.dataDir | quote }}
+  POS_THRESHOLD: {{ .Values.config.posThreshold | quote }}
+  NEG_THRESHOLD: {{ .Values.config.negThreshold | quote }}
+  LOG_EVERY: {{ .Values.config.logEvery | quote }}
+  HTTP_PORT: {{ .Values.api.port | quote }}

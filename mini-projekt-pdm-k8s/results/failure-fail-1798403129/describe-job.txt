@@ -1,0 +1,70 @@
+Name:               process-fail-1798403129
+Namespace:          pdm-sentiment
+Selector:           batch.kubernetes.io/controller-uid=0cbe4eb2-17e5-4f4b-b129-120148102338
+Labels:             app.kubernetes.io/component=worker
+                    app.kubernetes.io/instance=sentiment
+                    app.kubernetes.io/managed-by=Helm
+                    app.kubernetes.io/name=sentiment
+                    helm.sh/chart=sentiment-0.1.0
+                    pdm/run-id=fail-1798403129
+Annotations:        <none>
+Parallelism:        3
+Completions:        6
+Completion Mode:    Indexed
+Suspend:            false
+Backoff Limit:      6
+Start Time:         Sun, 27 Dec 2026 21:25:29 +0100
+Completed At:       Sun, 27 Dec 2026 21:25:49 +0100
+Duration:           20s
+Pods Statuses:      0 Active (0 Ready) / 6 Succeeded / 1 Failed
+Completed Indexes:  0-5
+Pod Template:
+  Labels:  app.kubernetes.io/component=worker
+           app.kubernetes.io/instance=sentiment
+           app.kubernetes.io/name=sentiment
+           batch.kubernetes.io/controller-uid=0cbe4eb2-17e5-4f4b-b129-120148102338
+           batch.kubernetes.io/job-name=process-fail-1798403129
+           controller-uid=0cbe4eb2-17e5-4f4b-b129-120148102338
+           job-name=process-fail-1798403129
+           pdm/run-id=fail-1798403129
+  Containers:
+   worker:
+    Image:      pdm-sentiment:1.0.0
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      python
+      worker.py
+    Limits:
+      cpu:     1
+      memory:  256Mi
+    Requests:
+      cpu:     500m
+      memory:  192Mi
+    Environment Variables from:
+      sentiment-config  ConfigMap  Optional: false
+    Environment:
+      RUN_ID:                fail-1798403129
+      DATASET:               amazon-120k-p6
+      PARTITIONS:            6
+      WORKER_SLEEP_SECONDS:  0
+    Mounts:
+      /data from data (rw)
+  Volumes:
+   data:
+    Type:          PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:     sentiment-data
+    ReadOnly:      false
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Events:
+  Type    Reason            Age   From            Message
+  ----    ------            ----  ----            -------
+  Normal  SuccessfulCreate  22s   job-controller  Created pod: process-fail-1798403129-0-q6tw8
+  Normal  SuccessfulCreate  22s   job-controller  Created pod: process-fail-1798403129-1-wkz4x
+  Normal  SuccessfulCreate  22s   job-controller  Created pod: process-fail-1798403129-2-gh4pm
+  Normal  SuccessfulCreate  15s   job-controller  Created pod: process-fail-1798403129-0-n9dkl
+  Normal  SuccessfulCreate  15s   job-controller  Created pod: process-fail-1798403129-3-wbv7q
+  Normal  SuccessfulCreate  15s   job-controller  Created pod: process-fail-1798403129-4-8czdb
+  Normal  SuccessfulCreate  9s    job-controller  Created pod: process-fail-1798403129-5-b767z
+  Normal  Completed         2s    job-controller  Job completed

@@ -1,0 +1,56 @@
+20:27:07 start job.batch/process-b1798399627-p3-r2
+20:27:23 ukończono job.batch/process-b1798399627-p3-r2
+NAME                                READY   STATUS      RESTARTS   AGE   IP           NODE                   NOMINATED NODE   READINESS GATES
+process-b1798399627-p3-r2-0-lc6gd   0/1     Completed   0          16s   10.42.4.44   k3d-pdm-mini-agent-0   <none>           <none>
+process-b1798399627-p3-r2-1-hmnvz   0/1     Completed   0          16s   10.42.4.45   k3d-pdm-mini-agent-0   <none>           <none>
+process-b1798399627-p3-r2-2-9s2ml   0/1     Completed   0          16s   10.42.4.43   k3d-pdm-mini-agent-0   <none>           <none>
+process-b1798399627-p3-r2-3-cgpwz   0/1     Completed   0          9s    10.42.4.46   k3d-pdm-mini-agent-0   <none>           <none>
+process-b1798399627-p3-r2-4-q8vzm   0/1     Completed   0          9s    10.42.4.47   k3d-pdm-mini-agent-0   <none>           <none>
+process-b1798399627-p3-r2-5-7rl4p   0/1     Completed   0          8s    10.42.4.48   k3d-pdm-mini-agent-0   <none>           <none>
+20:27:23 start job.batch/merge-b1798399627-p3-r2
+2026-12-27T19:27:24 [merge-b1798399627-p3-r2-zjxp9] wynik zapisany
+{
+  "summary": {
+    "All_Beauty": {
+      "reviews": 30000,
+      "positive_share": 0.8209,
+      "negative_share": 0.1226,
+      "neutral_share": 0.0565,
+      "rating_positive_share": 0.7474,
+      "agreement_with_rating": 0.8323
+    },
+    "Digital_Music": {
+      "reviews": 30000,
+      "positive_share": 0.8897,
+      "negative_share": 0.0626,
+      "neutral_share": 0.0477,
+      "rating_positive_share": 0.8849,
+      "agreement_with_rating": 0.8729
+    },
+    "Gift_Cards": {
+      "reviews": 30000,
+      "positive_share": 0.894,
+      "negative_share": 0.0433,
+      "neutral_share": 0.0627,
+      "rating_positive_share": 0.9317,
+      "agreement_with_rating": 0.8859
+    },
+    "Magazine_Subscriptions": {
+      "reviews": 30000,
+      "positive_share": 0.845,
+      "negative_share": 0.0959,
+      "neutral_share": 0.0591,
+      "rating_positive_share": 0.7727,
+      "agreement_with_rating": 0.8356
+    }
+  },
+  "invalid": {
+    "total": 0,
+    "by_reason": {}
+  }
+}
+RESULT_SHA256=9db2513822b60accba0bb87a4f9a3d049f6b512aab534defaf427b72535a7c19
+RECORDS_READ=120000
+RECORDS_VALID=120000
+MAX_CONCURRENCY=3
+WORK_SPAN_SECONDS=11.59

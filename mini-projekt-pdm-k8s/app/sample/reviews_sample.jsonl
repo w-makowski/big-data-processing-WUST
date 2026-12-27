@@ -1,0 +1,22 @@
+{"review_id": "s-001", "category": "Books", "rating": 5, "title": "Wonderful story", "text": "I love this book. It is excellent and beautiful."}
+{"review_id": "s-002", "category": "Books", "rating": 5, "title": "Great read", "text": "Amazing characters and a fantastic ending."}
+{"review_id": "s-003", "category": "Books", "rating": 4, "title": "Happy", "text": "My kids enjoy it every night."}
+{"review_id": "s-004", "category": "Books", "rating": 1, "title": "Terrible", "text": "Boring plot and awful writing. I hate it."}
+{"review_id": "s-005", "category": "Electronics", "rating": 5, "title": "Excellent cable", "text": "Works great and fast."}
+this is not json {
+{"review_id": "s-007", "category": "Books", "rating": 3, "title": "Paperback", "text": "The book has three hundred pages."}
+{"review_id": "s-008", "category": "Books", "rating": 5, "title": "Recommended", "text": "Perfect gift for my friend."}
+{"review_id": "s-009", "category": "Gift_Cards", "rating": 5, "title": "Great gift", "text": "Always a nice surprise."}
+{"review_id": "s-010", "category": "Books", "rating": 5, "title": "x"}
+{"review_id": "s-011", "category": "Electronics", "rating": 1, "title": "Broken", "text": "It stopped working after one day. Waste of money."}
+{"review_id": "s-012", "category": "Books", "rating": 2, "title": "Disappointed", "text": "The pages were damaged and torn."}
+{"review_id": "s-013", "category": "Books", "rating": 4, "title": "Second edition", "text": "Printed in 2019 with a blue cover."}
+{"review_id": "s-014", "category": "Electronics", "rating": 2, "title": "Horrible quality", "text": "Cheap plastic and bad sound."}
+{"review_id": "s-015", "category": "Electronics", "rating": 4, "title": "Love it", "text": "Good battery and nice screen."}
+{"review_id": "s-016", "category": "Books", "rating": 4, "title": "", "text": "   "}
+{"review_id": "s-017", "category": "Gift_Cards", "rating": 5, "title": "Card", "text": "Sent by email on Monday."}
+{"review_id": "s-018", "category": "Electronics", "rating": 4, "title": "Cable", "text": "The cable is two meters long."}
+{"review_id": "s-019", "category": "Electronics", "rating": 3, "title": "Useless", "text": "Poor design, sad purchase."}
+{"review_id": "s-020", "category": "Gift_Cards", "rating": 1, "title": "Problem", "text": "The code was invalid. A terrible problem."}
+{"review_id": "s-021", "rating": 5, "title": "Nice", "text": "Nice product."}
+{"review_id": "s-022", "category": "Electronics", "rating": "five", "title": "Ok", "text": "Good."}

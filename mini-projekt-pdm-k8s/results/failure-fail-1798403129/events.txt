@@ -1,0 +1,234 @@
+LAST SEEN   TYPE     REASON             OBJECT                                  MESSAGE
+58m         Normal   Scheduled          pod/process-b1798399648-p3-r3-1-dt5jk   Successfully assigned pdm-sentiment/process-b1798399648-p3-r3-1-dt5jk to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/merge-b1798399648-p3-r3-pxvwh       Successfully assigned pdm-sentiment/merge-b1798399648-p3-r3-pxvwh to k3d-pdm-mini-agent-0
+59m         Normal   Scheduled          pod/process-b1798399554-p1-r3-0-96gds   Successfully assigned pdm-sentiment/process-b1798399554-p1-r3-0-96gds to k3d-pdm-mini-agent-0
+60m         Normal   Scheduled          pod/process-b1798399506-p1-r2-5-pnz8n   Successfully assigned pdm-sentiment/process-b1798399506-p1-r2-5-pnz8n to k3d-pdm-mini-agent-0
+59m         Normal   Scheduled          pod/process-b1798399554-p1-r3-1-q5ckz   Successfully assigned pdm-sentiment/process-b1798399554-p1-r3-1-q5ckz to k3d-pdm-mini-agent-0
+59m         Normal   Scheduled          pod/process-b1798399554-p1-r3-2-ddvzs   Successfully assigned pdm-sentiment/process-b1798399554-p1-r3-2-ddvzs to k3d-pdm-mini-agent-0
+60m         Normal   Scheduled          pod/merge-b1798399506-p1-r2-7vl9x       Successfully assigned pdm-sentiment/merge-b1798399506-p1-r2-7vl9x to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399605-p3-r1-3-hk4l9   Successfully assigned pdm-sentiment/process-b1798399605-p3-r1-3-hk4l9 to k3d-pdm-mini-agent-0
+60m         Normal   Scheduled          pod/merge-b1798399458-p1-r1-t5rjx       Successfully assigned pdm-sentiment/merge-b1798399458-p1-r1-t5rjx to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399605-p3-r1-5-vnq5k   Successfully assigned pdm-sentiment/process-b1798399605-p3-r1-5-vnq5k to k3d-pdm-mini-agent-0
+59m         Normal   Scheduled          pod/process-b1798399605-p3-r1-2-h6f6b   Successfully assigned pdm-sentiment/process-b1798399605-p3-r1-2-h6f6b to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399627-p3-r2-0-lc6gd   Successfully assigned pdm-sentiment/process-b1798399627-p3-r2-0-lc6gd to k3d-pdm-mini-agent-0
+59m         Normal   Scheduled          pod/merge-b1798399554-p1-r3-qnqg7       Successfully assigned pdm-sentiment/merge-b1798399554-p1-r3-qnqg7 to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399648-p3-r3-0-gqgdl   Successfully assigned pdm-sentiment/process-b1798399648-p3-r3-0-gqgdl to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399627-p3-r2-1-hmnvz   Successfully assigned pdm-sentiment/process-b1798399627-p3-r2-1-hmnvz to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399627-p3-r2-2-9s2ml   Successfully assigned pdm-sentiment/process-b1798399627-p3-r2-2-9s2ml to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399627-p3-r2-3-cgpwz   Successfully assigned pdm-sentiment/process-b1798399627-p3-r2-3-cgpwz to k3d-pdm-mini-agent-0
+59m         Normal   Scheduled          pod/process-b1798399605-p3-r1-0-hxsnl   Successfully assigned pdm-sentiment/process-b1798399605-p3-r1-0-hxsnl to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/merge-b1798399605-p3-r1-vjgww       Successfully assigned pdm-sentiment/merge-b1798399605-p3-r1-vjgww to k3d-pdm-mini-agent-0
+8s          Normal   Scheduled          pod/process-fail-1798403129-5-b767z     Successfully assigned pdm-sentiment/process-fail-1798403129-5-b767z to k3d-pdm-mini-agent-0
+14s         Normal   Scheduled          pod/process-fail-1798403129-4-8czdb     Successfully assigned pdm-sentiment/process-fail-1798403129-4-8czdb to k3d-pdm-mini-agent-0
+14s         Normal   Scheduled          pod/process-fail-1798403129-3-wbv7q     Successfully assigned pdm-sentiment/process-fail-1798403129-3-wbv7q to k3d-pdm-mini-agent-0
+22s         Normal   Scheduled          pod/process-fail-1798403129-2-gh4pm     Successfully assigned pdm-sentiment/process-fail-1798403129-2-gh4pm to k3d-pdm-mini-agent-0
+22s         Normal   Scheduled          pod/process-fail-1798403129-1-wkz4x     Successfully assigned pdm-sentiment/process-fail-1798403129-1-wkz4x to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/merge-b1798399627-p3-r2-zjxp9       Successfully assigned pdm-sentiment/merge-b1798399627-p3-r2-zjxp9 to k3d-pdm-mini-agent-0
+22s         Normal   Scheduled          pod/process-fail-1798403129-0-q6tw8     Successfully assigned pdm-sentiment/process-fail-1798403129-0-q6tw8 to k3d-pdm-mini-agent-0
+14s         Normal   Scheduled          pod/process-fail-1798403129-0-n9dkl     Successfully assigned pdm-sentiment/process-fail-1798403129-0-n9dkl to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399648-p3-r3-5-fzxb8   Successfully assigned pdm-sentiment/process-b1798399648-p3-r3-5-fzxb8 to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399648-p3-r3-4-88vmw   Successfully assigned pdm-sentiment/process-b1798399648-p3-r3-4-88vmw to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399648-p3-r3-3-5l8b8   Successfully assigned pdm-sentiment/process-b1798399648-p3-r3-3-5l8b8 to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399627-p3-r2-5-7rl4p   Successfully assigned pdm-sentiment/process-b1798399627-p3-r2-5-7rl4p to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399648-p3-r3-2-5j6t7   Successfully assigned pdm-sentiment/process-b1798399648-p3-r3-2-5j6t7 to k3d-pdm-mini-agent-0
+59m         Normal   Scheduled          pod/process-b1798399554-p1-r3-3-dng5p   Successfully assigned pdm-sentiment/process-b1798399554-p1-r3-3-dng5p to k3d-pdm-mini-agent-0
+59m         Normal   Scheduled          pod/process-b1798399605-p3-r1-1-mlq8h   Successfully assigned pdm-sentiment/process-b1798399605-p3-r1-1-mlq8h to k3d-pdm-mini-agent-0
+60m         Normal   Scheduled          pod/process-b1798399506-p1-r2-4-vkdn4   Successfully assigned pdm-sentiment/process-b1798399506-p1-r2-4-vkdn4 to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399627-p3-r2-4-q8vzm   Successfully assigned pdm-sentiment/process-b1798399627-p3-r2-4-q8vzm to k3d-pdm-mini-agent-0
+60m         Normal   Scheduled          pod/process-b1798399458-p1-r1-5-w6jsx   Successfully assigned pdm-sentiment/process-b1798399458-p1-r1-5-w6jsx to k3d-pdm-mini-agent-0
+58m         Normal   Scheduled          pod/process-b1798399605-p3-r1-4-zmhnj   Successfully assigned pdm-sentiment/process-b1798399605-p3-r1-4-zmhnj to k3d-pdm-mini-agent-0
+59m         Normal   Scheduled          pod/process-b1798399554-p1-r3-4-zgndt   Successfully assigned pdm-sentiment/process-b1798399554-p1-r3-4-zgndt to k3d-pdm-mini-agent-0
+59m         Normal   Scheduled          pod/process-b1798399554-p1-r3-5-4smvk   Successfully assigned pdm-sentiment/process-b1798399554-p1-r3-5-4smvk to k3d-pdm-mini-agent-0
+60m         Normal   Scheduled          pod/process-b1798399506-p1-r2-3-kn2q2   Successfully assigned pdm-sentiment/process-b1798399506-p1-r2-3-kn2q2 to k3d-pdm-mini-agent-0
+60m         Normal   Scheduled          pod/process-b1798399506-p1-r2-2-mvptf   Successfully assigned pdm-sentiment/process-b1798399506-p1-r2-2-mvptf to k3d-pdm-mini-agent-0
+60m         Normal   Scheduled          pod/process-b1798399506-p1-r2-0-dtlbn   Successfully assigned pdm-sentiment/process-b1798399506-p1-r2-0-dtlbn to k3d-pdm-mini-agent-0
+60m         Normal   Scheduled          pod/process-b1798399506-p1-r2-1-5jwxr   Successfully assigned pdm-sentiment/process-b1798399506-p1-r2-1-5jwxr to k3d-pdm-mini-agent-0
+60m         Normal   SuccessfulCreate   job/process-b1798399458-p1-r1           Created pod: process-b1798399458-p1-r1-5-w6jsx
+60m         Normal   Created            pod/process-b1798399458-p1-r1-5-w6jsx   Container created
+60m         Normal   Pulled             pod/process-b1798399458-p1-r1-5-w6jsx   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+60m         Normal   Started            pod/process-b1798399458-p1-r1-5-w6jsx   Container started
+60m         Normal   Completed          job/process-b1798399458-p1-r1           Job completed
+60m         Normal   Created            pod/merge-b1798399458-p1-r1-t5rjx       Container created
+60m         Normal   SuccessfulCreate   job/merge-b1798399458-p1-r1             Created pod: merge-b1798399458-p1-r1-t5rjx
+60m         Normal   Started            pod/merge-b1798399458-p1-r1-t5rjx       Container started
+60m         Normal   Pulled             pod/merge-b1798399458-p1-r1-t5rjx       Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+60m         Normal   Completed          job/merge-b1798399458-p1-r1             Job completed
+60m         Normal   SuccessfulCreate   job/process-b1798399506-p1-r2           Created pod: process-b1798399506-p1-r2-0-dtlbn
+60m         Normal   Started            pod/process-b1798399506-p1-r2-0-dtlbn   Container started
+60m         Normal   Created            pod/process-b1798399506-p1-r2-0-dtlbn   Container created
+60m         Normal   Pulled             pod/process-b1798399506-p1-r2-0-dtlbn   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+60m         Normal   SuccessfulCreate   job/process-b1798399506-p1-r2           Created pod: process-b1798399506-p1-r2-1-5jwxr
+60m         Normal   Started            pod/process-b1798399506-p1-r2-1-5jwxr   Container started
+60m         Normal   Created            pod/process-b1798399506-p1-r2-1-5jwxr   Container created
+60m         Normal   Pulled             pod/process-b1798399506-p1-r2-1-5jwxr   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+60m         Normal   Created            pod/process-b1798399506-p1-r2-2-mvptf   Container created
+60m         Normal   Pulled             pod/process-b1798399506-p1-r2-2-mvptf   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+60m         Normal   SuccessfulCreate   job/process-b1798399506-p1-r2           Created pod: process-b1798399506-p1-r2-2-mvptf
+60m         Normal   Started            pod/process-b1798399506-p1-r2-2-mvptf   Container started
+60m         Normal   Started            pod/process-b1798399506-p1-r2-3-kn2q2   Container started
+60m         Normal   Pulled             pod/process-b1798399506-p1-r2-3-kn2q2   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+60m         Normal   SuccessfulCreate   job/process-b1798399506-p1-r2           Created pod: process-b1798399506-p1-r2-3-kn2q2
+60m         Normal   Created            pod/process-b1798399506-p1-r2-3-kn2q2   Container created
+60m         Normal   Pulled             pod/process-b1798399506-p1-r2-4-vkdn4   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+60m         Normal   SuccessfulCreate   job/process-b1798399506-p1-r2           Created pod: process-b1798399506-p1-r2-4-vkdn4
+60m         Normal   Started            pod/process-b1798399506-p1-r2-4-vkdn4   Container started
+60m         Normal   Created            pod/process-b1798399506-p1-r2-4-vkdn4   Container created
+60m         Normal   Started            pod/process-b1798399506-p1-r2-5-pnz8n   Container started
+60m         Normal   Created            pod/process-b1798399506-p1-r2-5-pnz8n   Container created
+60m         Normal   SuccessfulCreate   job/process-b1798399506-p1-r2           Created pod: process-b1798399506-p1-r2-5-pnz8n
+60m         Normal   Pulled             pod/process-b1798399506-p1-r2-5-pnz8n   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+60m         Normal   Completed          job/process-b1798399506-p1-r2           Job completed
+60m         Normal   Pulled             pod/merge-b1798399506-p1-r2-7vl9x       Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+60m         Normal   SuccessfulCreate   job/merge-b1798399506-p1-r2             Created pod: merge-b1798399506-p1-r2-7vl9x
+60m         Normal   Started            pod/merge-b1798399506-p1-r2-7vl9x       Container started
+60m         Normal   Created            pod/merge-b1798399506-p1-r2-7vl9x       Container created
+59m         Normal   Completed          job/merge-b1798399506-p1-r2             Job completed
+59m         Normal   SuccessfulCreate   job/process-b1798399554-p1-r3           Created pod: process-b1798399554-p1-r3-0-96gds
+59m         Normal   Created            pod/process-b1798399554-p1-r3-0-96gds   Container created
+59m         Normal   Started            pod/process-b1798399554-p1-r3-0-96gds   Container started
+59m         Normal   Pulled             pod/process-b1798399554-p1-r3-0-96gds   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+59m         Normal   SuccessfulCreate   job/process-b1798399554-p1-r3           Created pod: process-b1798399554-p1-r3-1-q5ckz
+59m         Normal   Started            pod/process-b1798399554-p1-r3-1-q5ckz   Container started
+59m         Normal   Pulled             pod/process-b1798399554-p1-r3-1-q5ckz   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+59m         Normal   Created            pod/process-b1798399554-p1-r3-1-q5ckz   Container created
+59m         Normal   SuccessfulCreate   job/process-b1798399554-p1-r3           Created pod: process-b1798399554-p1-r3-2-ddvzs
+59m         Normal   Started            pod/process-b1798399554-p1-r3-2-ddvzs   Container started
+59m         Normal   Created            pod/process-b1798399554-p1-r3-2-ddvzs   Container created
+59m         Normal   Pulled             pod/process-b1798399554-p1-r3-2-ddvzs   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+59m         Normal   SuccessfulCreate   job/process-b1798399554-p1-r3           Created pod: process-b1798399554-p1-r3-3-dng5p
+59m         Normal   Pulled             pod/process-b1798399554-p1-r3-3-dng5p   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+59m         Normal   Started            pod/process-b1798399554-p1-r3-3-dng5p   Container started
+59m         Normal   Created            pod/process-b1798399554-p1-r3-3-dng5p   Container created
+59m         Normal   SuccessfulCreate   job/process-b1798399554-p1-r3           Created pod: process-b1798399554-p1-r3-4-zgndt
+59m         Normal   Created            pod/process-b1798399554-p1-r3-4-zgndt   Container created
+59m         Normal   Pulled             pod/process-b1798399554-p1-r3-4-zgndt   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+59m         Normal   Started            pod/process-b1798399554-p1-r3-4-zgndt   Container started
+59m         Normal   SuccessfulCreate   job/process-b1798399554-p1-r3           Created pod: process-b1798399554-p1-r3-5-4smvk
+59m         Normal   Started            pod/process-b1798399554-p1-r3-5-4smvk   Container started
+59m         Normal   Pulled             pod/process-b1798399554-p1-r3-5-4smvk   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+59m         Normal   Created            pod/process-b1798399554-p1-r3-5-4smvk   Container created
+59m         Normal   Completed          job/process-b1798399554-p1-r3           Job completed
+59m         Normal   Pulled             pod/merge-b1798399554-p1-r3-qnqg7       Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+59m         Normal   Created            pod/merge-b1798399554-p1-r3-qnqg7       Container created
+59m         Normal   Started            pod/merge-b1798399554-p1-r3-qnqg7       Container started
+59m         Normal   SuccessfulCreate   job/merge-b1798399554-p1-r3             Created pod: merge-b1798399554-p1-r3-qnqg7
+59m         Normal   Completed          job/merge-b1798399554-p1-r3             Job completed
+59m         Normal   SuccessfulCreate   job/process-b1798399605-p3-r1           Created pod: process-b1798399605-p3-r1-1-mlq8h
+59m         Normal   SuccessfulCreate   job/process-b1798399605-p3-r1           Created pod: process-b1798399605-p3-r1-2-h6f6b
+59m         Normal   SuccessfulCreate   job/process-b1798399605-p3-r1           Created pod: process-b1798399605-p3-r1-0-hxsnl
+59m         Normal   Started            pod/process-b1798399605-p3-r1-2-h6f6b   Container started
+59m         Normal   Created            pod/process-b1798399605-p3-r1-1-mlq8h   Container created
+59m         Normal   Created            pod/process-b1798399605-p3-r1-0-hxsnl   Container created
+59m         Normal   Started            pod/process-b1798399605-p3-r1-0-hxsnl   Container started
+59m         Normal   Pulled             pod/process-b1798399605-p3-r1-1-mlq8h   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+59m         Normal   Pulled             pod/process-b1798399605-p3-r1-0-hxsnl   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+59m         Normal   Started            pod/process-b1798399605-p3-r1-1-mlq8h   Container started
+59m         Normal   Created            pod/process-b1798399605-p3-r1-2-h6f6b   Container created
+59m         Normal   Pulled             pod/process-b1798399605-p3-r1-2-h6f6b   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+59m         Normal   SuccessfulCreate   job/process-b1798399605-p3-r1           Created pod: process-b1798399605-p3-r1-3-hk4l9
+58m         Normal   Pulled             pod/process-b1798399605-p3-r1-3-hk4l9   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   SuccessfulCreate   job/process-b1798399605-p3-r1           Created pod: process-b1798399605-p3-r1-4-zmhnj
+58m         Normal   Created            pod/process-b1798399605-p3-r1-3-hk4l9   Container created
+58m         Normal   Started            pod/process-b1798399605-p3-r1-3-hk4l9   Container started
+58m         Normal   Started            pod/process-b1798399605-p3-r1-4-zmhnj   Container started
+58m         Normal   Created            pod/process-b1798399605-p3-r1-4-zmhnj   Container created
+58m         Normal   SuccessfulCreate   job/process-b1798399605-p3-r1           Created pod: process-b1798399605-p3-r1-5-vnq5k
+58m         Normal   Pulled             pod/process-b1798399605-p3-r1-4-zmhnj   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Started            pod/process-b1798399605-p3-r1-5-vnq5k   Container started
+58m         Normal   Pulled             pod/process-b1798399605-p3-r1-5-vnq5k   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Created            pod/process-b1798399605-p3-r1-5-vnq5k   Container created
+58m         Normal   Completed          job/process-b1798399605-p3-r1           Job completed
+58m         Normal   SuccessfulCreate   job/merge-b1798399605-p3-r1             Created pod: merge-b1798399605-p3-r1-vjgww
+58m         Normal   Started            pod/merge-b1798399605-p3-r1-vjgww       Container started
+58m         Normal   Created            pod/merge-b1798399605-p3-r1-vjgww       Container created
+58m         Normal   Pulled             pod/merge-b1798399605-p3-r1-vjgww       Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Completed          job/merge-b1798399605-p3-r1             Job completed
+58m         Normal   Created            pod/process-b1798399627-p3-r2-2-9s2ml   Container created
+58m         Normal   SuccessfulCreate   job/process-b1798399627-p3-r2           Created pod: process-b1798399627-p3-r2-0-lc6gd
+58m         Normal   Started            pod/process-b1798399627-p3-r2-2-9s2ml   Container started
+58m         Normal   Pulled             pod/process-b1798399627-p3-r2-2-9s2ml   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Pulled             pod/process-b1798399627-p3-r2-0-lc6gd   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Created            pod/process-b1798399627-p3-r2-0-lc6gd   Container created
+58m         Normal   Pulled             pod/process-b1798399627-p3-r2-1-hmnvz   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   SuccessfulCreate   job/process-b1798399627-p3-r2           Created pod: process-b1798399627-p3-r2-2-9s2ml
+58m         Normal   SuccessfulCreate   job/process-b1798399627-p3-r2           Created pod: process-b1798399627-p3-r2-1-hmnvz
+58m         Normal   Created            pod/process-b1798399627-p3-r2-1-hmnvz   Container created
+58m         Normal   Started            pod/process-b1798399627-p3-r2-0-lc6gd   Container started
+58m         Normal   Started            pod/process-b1798399627-p3-r2-1-hmnvz   Container started
+58m         Normal   Created            pod/process-b1798399627-p3-r2-4-q8vzm   Container created
+58m         Normal   Started            pod/process-b1798399627-p3-r2-3-cgpwz   Container started
+58m         Normal   Pulled             pod/process-b1798399627-p3-r2-3-cgpwz   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Created            pod/process-b1798399627-p3-r2-3-cgpwz   Container created
+58m         Normal   Started            pod/process-b1798399627-p3-r2-4-q8vzm   Container started
+58m         Normal   Pulled             pod/process-b1798399627-p3-r2-4-q8vzm   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   SuccessfulCreate   job/process-b1798399627-p3-r2           Created pod: process-b1798399627-p3-r2-3-cgpwz
+58m         Normal   SuccessfulCreate   job/process-b1798399627-p3-r2           Created pod: process-b1798399627-p3-r2-4-q8vzm
+58m         Normal   SuccessfulCreate   job/process-b1798399627-p3-r2           Created pod: process-b1798399627-p3-r2-5-7rl4p
+58m         Normal   Created            pod/process-b1798399627-p3-r2-5-7rl4p   Container created
+58m         Normal   Pulled             pod/process-b1798399627-p3-r2-5-7rl4p   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Started            pod/process-b1798399627-p3-r2-5-7rl4p   Container started
+58m         Normal   Completed          job/process-b1798399627-p3-r2           Job completed
+58m         Normal   SuccessfulCreate   job/merge-b1798399627-p3-r2             Created pod: merge-b1798399627-p3-r2-zjxp9
+58m         Normal   Created            pod/merge-b1798399627-p3-r2-zjxp9       Container created
+58m         Normal   Started            pod/merge-b1798399627-p3-r2-zjxp9       Container started
+58m         Normal   Pulled             pod/merge-b1798399627-p3-r2-zjxp9       Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Completed          job/merge-b1798399627-p3-r2             Job completed
+58m         Normal   SuccessfulCreate   job/process-b1798399648-p3-r3           Created pod: process-b1798399648-p3-r3-1-dt5jk
+58m         Normal   SuccessfulCreate   job/process-b1798399648-p3-r3           Created pod: process-b1798399648-p3-r3-2-5j6t7
+58m         Normal   SuccessfulCreate   job/process-b1798399648-p3-r3           Created pod: process-b1798399648-p3-r3-0-gqgdl
+58m         Normal   Pulled             pod/process-b1798399648-p3-r3-2-5j6t7   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Started            pod/process-b1798399648-p3-r3-1-dt5jk   Container started
+58m         Normal   Created            pod/process-b1798399648-p3-r3-2-5j6t7   Container created
+58m         Normal   Started            pod/process-b1798399648-p3-r3-0-gqgdl   Container started
+58m         Normal   Started            pod/process-b1798399648-p3-r3-2-5j6t7   Container started
+58m         Normal   Created            pod/process-b1798399648-p3-r3-0-gqgdl   Container created
+58m         Normal   Pulled             pod/process-b1798399648-p3-r3-0-gqgdl   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Pulled             pod/process-b1798399648-p3-r3-1-dt5jk   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Created            pod/process-b1798399648-p3-r3-1-dt5jk   Container created
+58m         Normal   Pulled             pod/process-b1798399648-p3-r3-3-5l8b8   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Created            pod/process-b1798399648-p3-r3-3-5l8b8   Container created
+58m         Normal   Started            pod/process-b1798399648-p3-r3-3-5l8b8   Container started
+58m         Normal   SuccessfulCreate   job/process-b1798399648-p3-r3           Created pod: process-b1798399648-p3-r3-3-5l8b8
+58m         Normal   Pulled             pod/process-b1798399648-p3-r3-4-88vmw   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Started            pod/process-b1798399648-p3-r3-5-fzxb8   Container started
+58m         Normal   Created            pod/process-b1798399648-p3-r3-5-fzxb8   Container created
+58m         Normal   Pulled             pod/process-b1798399648-p3-r3-5-fzxb8   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   SuccessfulCreate   job/process-b1798399648-p3-r3           Created pod: process-b1798399648-p3-r3-4-88vmw
+58m         Normal   SuccessfulCreate   job/process-b1798399648-p3-r3           Created pod: process-b1798399648-p3-r3-5-fzxb8
+58m         Normal   Started            pod/process-b1798399648-p3-r3-4-88vmw   Container started
+58m         Normal   Created            pod/process-b1798399648-p3-r3-4-88vmw   Container created
+58m         Normal   Pulled             pod/merge-b1798399648-p3-r3-pxvwh       Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+58m         Normal   Created            pod/merge-b1798399648-p3-r3-pxvwh       Container created
+58m         Normal   SuccessfulCreate   job/merge-b1798399648-p3-r3             Created pod: merge-b1798399648-p3-r3-pxvwh
+58m         Normal   Completed          job/process-b1798399648-p3-r3           Job completed
+58m         Normal   Started            pod/merge-b1798399648-p3-r3-pxvwh       Container started
+58m         Normal   Completed          job/merge-b1798399648-p3-r3             Job completed
+22s         Normal   SuccessfulCreate   job/process-fail-1798403129             Created pod: process-fail-1798403129-1-wkz4x
+22s         Normal   SuccessfulCreate   job/process-fail-1798403129             Created pod: process-fail-1798403129-0-q6tw8
+22s         Normal   SuccessfulCreate   job/process-fail-1798403129             Created pod: process-fail-1798403129-2-gh4pm
+22s         Normal   Started            pod/process-fail-1798403129-2-gh4pm     Container started
+22s         Normal   Created            pod/process-fail-1798403129-2-gh4pm     Container created
+22s         Normal   Pulled             pod/process-fail-1798403129-2-gh4pm     Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+21s         Normal   Created            pod/process-fail-1798403129-0-q6tw8     Container created
+21s         Normal   Pulled             pod/process-fail-1798403129-0-q6tw8     Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+21s         Normal   Created            pod/process-fail-1798403129-1-wkz4x     Container created
+21s         Normal   Pulled             pod/process-fail-1798403129-1-wkz4x     Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+21s         Normal   Started            pod/process-fail-1798403129-1-wkz4x     Container started
+21s         Normal   Started            pod/process-fail-1798403129-0-q6tw8     Container started
+15s         Normal   SuccessfulCreate   job/process-fail-1798403129             Created pod: process-fail-1798403129-4-8czdb
+15s         Normal   SuccessfulCreate   job/process-fail-1798403129             Created pod: process-fail-1798403129-3-wbv7q
+15s         Normal   SuccessfulCreate   job/process-fail-1798403129             Created pod: process-fail-1798403129-0-n9dkl
+14s         Normal   Started            pod/process-fail-1798403129-3-wbv7q     Container started
+14s         Normal   Created            pod/process-fail-1798403129-3-wbv7q     Container created
+14s         Normal   Created            pod/process-fail-1798403129-4-8czdb     Container created
+14s         Normal   Pulled             pod/process-fail-1798403129-3-wbv7q     Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+14s         Normal   Started            pod/process-fail-1798403129-4-8czdb     Container started
+14s         Normal   Pulled             pod/process-fail-1798403129-4-8czdb     Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+14s         Normal   Started            pod/process-fail-1798403129-0-n9dkl     Container started
+14s         Normal   Created            pod/process-fail-1798403129-0-n9dkl     Container created
+14s         Normal   Pulled             pod/process-fail-1798403129-0-n9dkl     Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+9s          Normal   SuccessfulCreate   job/process-fail-1798403129             Created pod: process-fail-1798403129-5-b767z
+8s          Normal   Started            pod/process-fail-1798403129-5-b767z     Container started
+8s          Normal   Created            pod/process-fail-1798403129-5-b767z     Container created
+8s          Normal   Pulled             pod/process-fail-1798403129-5-b767z     Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+2s          Normal   Completed          job/process-fail-1798403129             Job completed

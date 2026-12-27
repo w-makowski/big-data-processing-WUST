@@ -1,0 +1,93 @@
+### PRZED
+REVISION	UPDATED                 	STATUS    	CHART          	APP VERSION	DESCRIPTION     
+1       	Sun Dec 27 19:38:25 2026	superseded	sentiment-0.1.0	1.0.0      	Install complete
+2       	Sun Dec 27 21:42:43 2026	superseded	sentiment-0.1.0	1.0.0      	Upgrade complete
+3       	Sun Dec 27 21:46:46 2026	superseded	sentiment-0.1.0	1.0.0      	Rollback to 1   
+4       	Sun Dec 27 21:47:04 2026	superseded	sentiment-0.1.0	1.0.0      	Upgrade complete
+5       	Sun Dec 27 21:57:42 2026	deployed  	sentiment-0.1.0	1.0.0      	Rollback to 3   
+{
+  "service": "pdm-sentiment",
+  "version": "1.0.0",
+  "endpoints": [
+    "/result",
+    "/result?run=<id>",
+    "/runs",
+    "/healthz",
+    "/readyz"
+  ]
+}
+
+Joby przed: 20
+### UPGRADE -> 1.0.1
+Release "sentiment" has been upgraded. Happy Helming!
+NAME: sentiment
+LAST DEPLOYED: Sun Dec 27 21:59:45 2026
+NAMESPACE: pdm-sentiment
+STATUS: deployed
+REVISION: 6
+DESCRIPTION: Upgrade complete
+TEST SUITE: None
+NOTES:
+Usługa sentiment (obraz pdm-sentiment:1.0.1) wdrożona.
+Wynik:  kubectl -n pdm-sentiment port-forward svc/sentiment 8080:80
+        curl -s http://127.0.0.1:8080/result
+Pipeline uruchamiasz skryptami z katalogu scripts/ (Joby nie należą do tego wydania).
+deployment "sentiment" successfully rolled out
+NAME                                   DESIRED   CURRENT   READY   AGE    CONTAINERS   IMAGES                SELECTOR
+replicaset.apps/sentiment-694d54cd94   1         1         1       17m    api          pdm-sentiment:1.0.1   app.kubernetes.io/component=api,app.kubernetes.io/instance=sentiment,app.kubernetes.io/name=sentiment,pod-template-hash=694d54cd94
+replicaset.apps/sentiment-7d457b767    0         0         0       141m   api          pdm-sentiment:1.0.0   app.kubernetes.io/component=api,app.kubernetes.io/instance=sentiment,app.kubernetes.io/name=sentiment,pod-template-hash=7d457b767
+
+NAME                             READY   STATUS    RESTARTS   AGE   IP           NODE                   NOMINATED NODE   READINESS GATES
+pod/sentiment-694d54cd94-hj9jw   1/1     Running   0          3s    10.42.4.77   k3d-pdm-mini-agent-0   <none>           <none>
+REVISION	UPDATED                 	STATUS    	CHART          	APP VERSION	DESCRIPTION     
+1       	Sun Dec 27 19:38:25 2026	superseded	sentiment-0.1.0	1.0.0      	Install complete
+2       	Sun Dec 27 21:42:43 2026	superseded	sentiment-0.1.0	1.0.0      	Upgrade complete
+3       	Sun Dec 27 21:46:46 2026	superseded	sentiment-0.1.0	1.0.0      	Rollback to 1   
+4       	Sun Dec 27 21:47:04 2026	superseded	sentiment-0.1.0	1.0.0      	Upgrade complete
+5       	Sun Dec 27 21:57:42 2026	superseded	sentiment-0.1.0	1.0.0      	Rollback to 3   
+6       	Sun Dec 27 21:59:45 2026	deployed  	sentiment-0.1.0	1.0.0      	Upgrade complete
+{
+  "service": "pdm-sentiment",
+  "version": "1.0.1",
+  "endpoints": [
+    "/result",
+    "/result?run=<id>",
+    "/runs",
+    "/healthz",
+    "/readyz"
+  ]
+}
+
+/result -> 200 OK (wynik nadal dostępny)
+Joby po upgrade:20
+### ROLLBACK do poprzedniej rewizji
+Rollback was a success! Happy Helming!
+deployment "sentiment" successfully rolled out
+NAME                                   DESIRED   CURRENT   READY   AGE    CONTAINERS   IMAGES                SELECTOR
+replicaset.apps/sentiment-694d54cd94   0         0         0       17m    api          pdm-sentiment:1.0.1   app.kubernetes.io/component=api,app.kubernetes.io/instance=sentiment,app.kubernetes.io/name=sentiment,pod-template-hash=694d54cd94
+replicaset.apps/sentiment-7d457b767    1         1         1       141m   api          pdm-sentiment:1.0.0   app.kubernetes.io/component=api,app.kubernetes.io/instance=sentiment,app.kubernetes.io/name=sentiment,pod-template-hash=7d457b767
+
+NAME                            READY   STATUS    RESTARTS   AGE   IP           NODE                   NOMINATED NODE   READINESS GATES
+pod/sentiment-7d457b767-rzzwx   1/1     Running   0          5s    10.42.4.78   k3d-pdm-mini-agent-0   <none>           <none>
+REVISION	UPDATED                 	STATUS    	CHART          	APP VERSION	DESCRIPTION     
+1       	Sun Dec 27 19:38:25 2026	superseded	sentiment-0.1.0	1.0.0      	Install complete
+2       	Sun Dec 27 21:42:43 2026	superseded	sentiment-0.1.0	1.0.0      	Upgrade complete
+3       	Sun Dec 27 21:46:46 2026	superseded	sentiment-0.1.0	1.0.0      	Rollback to 1   
+4       	Sun Dec 27 21:47:04 2026	superseded	sentiment-0.1.0	1.0.0      	Upgrade complete
+5       	Sun Dec 27 21:57:42 2026	superseded	sentiment-0.1.0	1.0.0      	Rollback to 3   
+6       	Sun Dec 27 21:59:45 2026	superseded	sentiment-0.1.0	1.0.0      	Upgrade complete
+7       	Sun Dec 27 21:59:50 2026	deployed  	sentiment-0.1.0	1.0.0      	Rollback to 5   
+{
+  "service": "pdm-sentiment",
+  "version": "1.0.0",
+  "endpoints": [
+    "/result",
+    "/result?run=<id>",
+    "/runs",
+    "/healthz",
+    "/readyz"
+  ]
+}
+
+/result -> 200 OK (wynik nadal dostępny)
+Joby po rollback:20

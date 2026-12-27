@@ -1,0 +1,36 @@
+{{- if .Values.renderJobs }}
+# Etap 2: scalanie wyników częściowych (uruchamiany przez skrypt dopiero po ukończeniu process-<runId>).
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: merge-{{ required "ustaw --set runId=<id>" .Values.runId }}
+  labels:
+    {{- include "sentiment.labels" . | nindent 4 }}
+    app.kubernetes.io/component: merge
+    pdm/run-id: {{ .Values.runId | quote }}
+spec:
+  backoffLimit: 2
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: {{ .Chart.Name }}
+        app.kubernetes.io/instance: {{ .Release.Name }}
+        app.kubernetes.io/component: merge
+        pdm/run-id: {{ .Values.runId | quote }}
+    spec:
+      restartPolicy: Never
+      securityContext:
+        runAsNonRoot: true
+      containers:
+        - name: merge
+          command: ["python", "merge.py"]
+          {{- include "sentiment.pipelineImage" . | nindent 10 }}
+          env:
+            - {name: RUN_ID, value: {{ .Values.runId | quote }}}
+            - {name: DATASET, value: {{ .Values.pipeline.dataset | quote }}}
+            - {name: PARTITIONS, value: {{ .Values.pipeline.partitions | quote }}}
+            - {name: EXPECTED_FILE, value: {{ .Values.pipeline.expectedFile | quote }}}
+          resources:
+            {{- toYaml .Values.pipeline.mergeResources | nindent 12 }}
+      {{- include "sentiment.dataVolume" . | nindent 6 }}
+{{- end }}

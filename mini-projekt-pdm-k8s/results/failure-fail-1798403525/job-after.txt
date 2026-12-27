@@ -1,0 +1,2 @@
+NAME                      STATUS     COMPLETIONS   DURATION   AGE   CONTAINERS   IMAGES                SELECTOR
+process-fail-1798403525   Complete   6/6           21s        23s   worker       pdm-sentiment:1.0.0   batch.kubernetes.io/controller-uid=132a9de3-c4f7-4f5a-af17-e9eec65a9440

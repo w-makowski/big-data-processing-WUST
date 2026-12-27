@@ -1,0 +1,7 @@
+2026-12-27T20:25:37 [process-fail-1798403129-0] start run=fail-1798403129 partycja=0/6 zbiór=amazon-120k-p6
+2026-12-27T20:25:38 [process-fail-1798403129-0] przetworzono 5000 rekordów
+2026-12-27T20:25:39 [process-fail-1798403129-0] przetworzono 10000 rekordów
+2026-12-27T20:25:40 [process-fail-1798403129-0] przetworzono 15000 rekordów
+2026-12-27T20:25:41 [process-fail-1798403129-0] przetworzono 20000 rekordów
+2026-12-27T20:25:41 [process-fail-1798403129-0] wynik częściowy /data/runs/fail-1798403129/partials/part-00000.json już istnieje - nadpisuję (zapis idempotentny)
+2026-12-27T20:25:41 [process-fail-1798403129-0] koniec partycji 0: 20000 rekordów, 0 błędnych, 4.3s -> /data/runs/fail-1798403129/partials/part-00000.json

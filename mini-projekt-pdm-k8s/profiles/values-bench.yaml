@@ -1,0 +1,14 @@
+# Profil POMIAROWY: Amazon Reviews 2023, 4 kategorie x 30 000 = 120 000 recenzji, 6 partycji.
+# Zasoby wykonawcy dziedziczone z values.yaml (te same dla parallelism 1 i 3).
+# Użycie: ./scripts/prepare_data.sh profiles/values-bench.yaml
+#         ./scripts/bench.sh          (3x parallelism=1 i 3x parallelism=3)
+pipeline:
+  dataset: amazon-120k-p6
+  source: amazon
+  partitions: 6
+  parallelism: 1                     # nadpisywane przez --set pipeline.parallelism w skryptach
+  expectedFile: ""
+  amazon:
+    categories: "All_Beauty,Digital_Music,Gift_Cards,Magazine_Subscriptions"
+    perCategory: 30000
+    seed: 42

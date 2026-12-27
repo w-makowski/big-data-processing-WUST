@@ -1,0 +1,28 @@
+Release "sentiment" does not exist. Installing it now.
+NAME: sentiment
+LAST DEPLOYED: Sun Dec 27 19:38:25 2026
+NAMESPACE: pdm-sentiment
+STATUS: deployed
+REVISION: 1
+DESCRIPTION: Install complete
+TEST SUITE: None
+NOTES:
+Usługa sentiment (obraz pdm-sentiment:1.0.0) wdrożona.
+Wynik:  kubectl -n pdm-sentiment port-forward svc/sentiment 8080:80
+        curl -s http://127.0.0.1:8080/result
+Pipeline uruchamiasz skryptami z katalogu scripts/ (Joby nie należą do tego wydania).
+NAME                        READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES                SELECTOR
+deployment.apps/sentiment   1/1     1            1           10s   api          pdm-sentiment:1.0.0   app.kubernetes.io/component=api,app.kubernetes.io/instance=sentiment,app.kubernetes.io/name=sentiment
+
+NAME                TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)   AGE   SELECTOR
+service/sentiment   ClusterIP   10.43.136.189   <none>        80/TCP    10s   app.kubernetes.io/component=api,app.kubernetes.io/instance=sentiment,app.kubernetes.io/name=sentiment
+
+NAME                                   STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+persistentvolumeclaim/sentiment-data   Bound    pvc-bfc56a95-2fdc-4f36-b449-12e3ce77bbac   1Gi        RWO            local-path     <unset>                 10s   Filesystem
+
+NAME                         DATA   AGE
+configmap/kube-root-ca.crt   1      11s
+configmap/sentiment-config   5      11s
+
+NAME                            READY   STATUS    RESTARTS   AGE   IP          NODE                   NOMINATED NODE   READINESS GATES
+pod/sentiment-7d457b767-nxbr8   1/1     Running   0          10s   10.42.4.6   k3d-pdm-mini-agent-0   <none>           <none>

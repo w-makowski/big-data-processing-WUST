@@ -1,0 +1,15 @@
+{
+  "_opis": "Oczekiwany wynik dla reviews_sample.jsonl (22 linie: 17 poprawnych, 5 celowo błędnych). Wynik nie zależy od liczby partycji. Etykieta VADER: compound >= 0.05 positive, <= -0.05 negative, inaczej neutral. rating_positive = rating >= 4; agree = (etykieta positive) == (rating >= 4).",
+  "counts": {
+    "categories": {
+      "Books": {"valid": 8, "positive": 4, "negative": 2, "neutral": 2, "rating_positive": 5, "agree": 7},
+      "Electronics": {"valid": 6, "positive": 2, "negative": 3, "neutral": 1, "rating_positive": 3, "agree": 5},
+      "Gift_Cards": {"valid": 3, "positive": 1, "negative": 1, "neutral": 1, "rating_positive": 2, "agree": 2}
+    },
+    "invalid": {
+      "total": 5,
+      "by_reason": {"bad_rating": 1, "empty_text": 1, "invalid_json": 1, "missing_category": 1, "missing_text": 1}
+    }
+  },
+  "_odsetki_pozytywnych": {"Books": "4/8 = 0.5", "Electronics": "2/6 = 0.3333", "Gift_Cards": "1/3 = 0.3333", "razem": "7/17 = 0.4118"}
+}

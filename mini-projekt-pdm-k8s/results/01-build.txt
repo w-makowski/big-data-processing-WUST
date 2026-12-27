@@ -1,0 +1,164 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 850B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.8-slim-bookworm
+#2 ...
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.8-slim-bookworm
+#2 DONE 16.9s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 116B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 23.34kB done
+#5 DONE 0.0s
+
+#6 [1/7] FROM docker.io/library/python:3.12.8-slim-bookworm@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0
+#6 resolve docker.io/library/python:3.12.8-slim-bookworm@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0 done
+#6 sha256:af32cf0c840cd32db3ac188b694c1459fe95a4dbcb7362109510a6043dabff86 0B / 250B 0.2s
+#6 sha256:af32cf0c840cd32db3ac188b694c1459fe95a4dbcb7362109510a6043dabff86 250B / 250B 0.2s done
+#6 sha256:792a49284dca71fdcab465b37c2c23ee9dde489334f201a65681cdf4e2ca6051 0B / 13.56MB 0.3s
+#6 sha256:93aa4e5d5dd64d3d056de9a6b0264c88e1fea27495bb2ec64859a43cdbf4a556 0B / 3.33MB 0.2s
+#6 sha256:4d2547c084994a809c138e688fbe4ee14eedbc6e2defc5b1c680edd16e291473 0B / 28.04MB 0.2s
+#6 sha256:792a49284dca71fdcab465b37c2c23ee9dde489334f201a65681cdf4e2ca6051 8.39MB / 13.56MB 0.5s
+#6 sha256:792a49284dca71fdcab465b37c2c23ee9dde489334f201a65681cdf4e2ca6051 13.56MB / 13.56MB 0.5s done
+#6 sha256:93aa4e5d5dd64d3d056de9a6b0264c88e1fea27495bb2ec64859a43cdbf4a556 3.33MB / 3.33MB 0.7s done
+#6 sha256:4d2547c084994a809c138e688fbe4ee14eedbc6e2defc5b1c680edd16e291473 8.39MB / 28.04MB 0.8s
+#6 sha256:4d2547c084994a809c138e688fbe4ee14eedbc6e2defc5b1c680edd16e291473 18.87MB / 28.04MB 0.9s
+#6 sha256:4d2547c084994a809c138e688fbe4ee14eedbc6e2defc5b1c680edd16e291473 28.04MB / 28.04MB 1.0s done
+#6 extracting sha256:4d2547c084994a809c138e688fbe4ee14eedbc6e2defc5b1c680edd16e291473
+#6 extracting sha256:4d2547c084994a809c138e688fbe4ee14eedbc6e2defc5b1c680edd16e291473 0.5s done
+#6 DONE 1.6s
+
+#6 [1/7] FROM docker.io/library/python:3.12.8-slim-bookworm@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0
+#6 extracting sha256:93aa4e5d5dd64d3d056de9a6b0264c88e1fea27495bb2ec64859a43cdbf4a556 0.1s done
+#6 extracting sha256:792a49284dca71fdcab465b37c2c23ee9dde489334f201a65681cdf4e2ca6051
+#6 extracting sha256:792a49284dca71fdcab465b37c2c23ee9dde489334f201a65681cdf4e2ca6051 0.2s done
+#6 DONE 1.9s
+
+#6 [1/7] FROM docker.io/library/python:3.12.8-slim-bookworm@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0
+#6 extracting sha256:af32cf0c840cd32db3ac188b694c1459fe95a4dbcb7362109510a6043dabff86 done
+#6 DONE 1.9s
+
+#7 [2/7] WORKDIR /app
+#7 DONE 0.2s
+
+#8 [3/7] COPY requirements.txt .
+#8 DONE 0.0s
+
+#9 [4/7] RUN pip install -r requirements.txt
+#9 1.051 Collecting vaderSentiment==3.3.2 (from -r requirements.txt (line 1))
+#9 1.176   Downloading vaderSentiment-3.3.2-py2.py3-none-any.whl.metadata (572 bytes)
+#9 1.231 Collecting requests==2.32.3 (from -r requirements.txt (line 2))
+#9 1.260   Downloading requests-2.32.3-py3-none-any.whl.metadata (4.6 kB)
+#9 1.440 Collecting charset-normalizer<4,>=2 (from requests==2.32.3->-r requirements.txt (line 2))
+#9 1.470   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (43 kB)
+#9 1.529 Collecting idna<4,>=2.5 (from requests==2.32.3->-r requirements.txt (line 2))
+#9 1.556   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#9 1.605 Collecting urllib3<3,>=1.21.1 (from requests==2.32.3->-r requirements.txt (line 2))
+#9 1.632   Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+#9 1.680 Collecting certifi>=2017.4.17 (from requests==2.32.3->-r requirements.txt (line 2))
+#9 1.706   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#9 1.752 Downloading vaderSentiment-3.3.2-py2.py3-none-any.whl (125 kB)
+#9 1.803 Downloading requests-2.32.3-py3-none-any.whl (64 kB)
+#9 1.831 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#9 1.867 Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (239 kB)
+#9 1.902 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#9 1.932 Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+#9 1.956 Installing collected packages: urllib3, idna, charset-normalizer, certifi, requests, vaderSentiment
+#9 2.114 Successfully installed certifi-2026.11.20 charset-normalizer-3.5.3 idna-3.22 requests-2.32.3 urllib3-2.8.1 vaderSentiment-3.3.2
+#9 2.114 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 DONE 2.2s
+
+#10 [5/7] COPY *.py ./
+#10 DONE 0.0s
+
+#11 [6/7] COPY sample/ ./sample/
+#11 DONE 0.0s
+
+#12 [7/7] RUN useradd --uid 10001 --no-create-home app
+#12 DONE 0.1s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 0.2s done
+#13 exporting manifest sha256:a203399b88a202319c518c930e39eed066e76226192e9e8f770bbbecdc42a45b done
+#13 exporting config sha256:447a2632e8c6bd326715d705083c58b615c1518b0064fb0413b49c0d7d2b8c10 done
+#13 exporting attestation manifest sha256:e580c08d2da4858eb1c276c5732c3547da0fcccaa01f4826a14ca5c739c45ca4 done
+#13 exporting manifest list sha256:c094749265c456d86cc9736e4f8e37b4cb86353175a769327e8045311a8a98d8 done
+#13 naming to docker.io/library/pdm-sentiment:1.0.0 done
+#13 unpacking to docker.io/library/pdm-sentiment:1.0.0 0.1s done
+#13 DONE 0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/iplf1latc0mk2yrb45441v7cp
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 850B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.8-slim-bookworm
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 116B done
+#3 DONE 0.0s
+
+#4 [1/7] FROM docker.io/library/python:3.12.8-slim-bookworm@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0
+#4 resolve docker.io/library/python:3.12.8-slim-bookworm@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 628B done
+#5 DONE 0.0s
+
+#6 [6/7] COPY sample/ ./sample/
+#6 CACHED
+
+#7 [4/7] RUN pip install -r requirements.txt
+#7 CACHED
+
+#8 [5/7] COPY *.py ./
+#8 CACHED
+
+#9 [2/7] WORKDIR /app
+#9 CACHED
+
+#10 [3/7] COPY requirements.txt .
+#10 CACHED
+
+#11 [7/7] RUN useradd --uid 10001 --no-create-home app
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:6ceda809d12df8cfe31d2b921436c57d2dd5261c0e88d340004179fb5068d3b8 done
+#12 exporting config sha256:3071a6171518d0d3e87de3b6a1f04861108857444febc1f1d9abea3d5aaf9d5b done
+#12 exporting attestation manifest sha256:7066923638d16fe07072af0f3aa9e56ae58439c804432ce29307a1922f85abb7 done
+#12 exporting manifest list sha256:447304249423f7191dcf868a604502466d07151bde1c02374ed77ce23d2d8198 done
+#12 naming to docker.io/library/pdm-sentiment:1.0.1 done
+#12 unpacking to docker.io/library/pdm-sentiment:1.0.1 done
+#12 DONE 0.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/erwyncbqr7uw1sglicdec6ljq
+REPOSITORY      TAG       IMAGE ID       CREATED        SIZE
+pdm-sentiment   1.0.0     c094749265c4   1 second ago   217MB
+pdm-sentiment   1.0.1     447304249423   1 second ago   217MB
+[36mINFO[0m[0000] Importing image(s) into cluster 'pdm-mini'   
+[36mINFO[0m[0000] Saving 2 image(s) from runtime...            
+[36mINFO[0m[0001] Importing images into nodes...               
+[36mINFO[0m[0001] Importing images from tarball '/k3d/images/k3d-pdm-mini-images-20261227192538.tar' into node 'k3d-pdm-mini-server-0'... 
+[36mINFO[0m[0001] Importing images from tarball '/k3d/images/k3d-pdm-mini-images-20261227192538.tar' into node 'k3d-pdm-mini-agent-1'... 
+[36mINFO[0m[0001] Importing images from tarball '/k3d/images/k3d-pdm-mini-images-20261227192538.tar' into node 'k3d-pdm-mini-agent-0'... 
+[36mINFO[0m[0003] Removing the tarball(s) from image volume... 
+[36mINFO[0m[0004] Removing k3d-tools node...                   
+[36mINFO[0m[0005] Successfully imported image(s)               
+[36mINFO[0m[0005] Successfully imported 2 image(s) into 1 cluster(s) 

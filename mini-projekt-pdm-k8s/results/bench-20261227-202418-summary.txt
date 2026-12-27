@@ -1,0 +1,6 @@
+
+Zbiór: 120000 rekordów, 6 partycji. Węzły: NODE                    CPU   MEM;k3d-pdm-mini-agent-0    10    9145028Ki;k3d-pdm-mini-agent-1    10    9145028Ki;k3d-pdm-mini-server-0   10    9145028Ki;
+Mediana p=1: 43s  (2790.7 rek/s)
+Mediana p=3: 15s  (8000.0 rek/s)
+Przyspieszenie (mediana p=1 / mediana p=3): 2.87
+Zgodność wyników: OK - wszystkie przebiegi mają identyczny RESULT_SHA256

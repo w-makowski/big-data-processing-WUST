@@ -1,0 +1,9 @@
+# Profil MAŁEJ PRÓBKI: 22 rekordy (w tym 5 błędnych), 4 partycje, znany wynik (expected.json).
+# Użycie: ./scripts/prepare_data.sh profiles/values-sample.yaml
+#         ./scripts/run_pipeline.sh profiles/values-sample.yaml s1
+pipeline:
+  dataset: sample-p4
+  source: sample
+  partitions: 4
+  parallelism: 2
+  expectedFile: /app/sample/expected.json   # merge kończy się błędem, jeśli wynik się nie zgadza

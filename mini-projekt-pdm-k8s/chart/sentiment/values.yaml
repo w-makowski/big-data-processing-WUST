@@ -1,0 +1,63 @@
+# Wartości domyślne chartu "sentiment".
+# Wydanie Helm (helm install/upgrade) tworzy tylko część stałą: ConfigMap, PVC, Deployment, Service.
+# Joby (prepare / process / merge) są renderowane z tego samego chartu tylko przez skrypty
+# (renderJobs=true) i NIE należą do wydania -> helm upgrade usługi nie uruchamia pipeline'u.
+
+image:
+  repository: pdm-sentiment       # obraz lokalny, dostarczany przez `k3d image import`
+  pullPolicy: IfNotPresent        # nie pobieraj z rejestru, użyj zaimportowanego
+
+# ---------- usługa HTTP (Deployment + Service) ----------
+api:
+  image:
+    tag: "1.0.0"                  # zmieniany przy helm upgrade (1.0.1) i przywracany helm rollback
+  replicaCount: 1
+  port: 8080
+  resources:
+    requests: {cpu: 50m, memory: 64Mi}
+    limits: {cpu: 250m, memory: 128Mi}
+
+service:
+  type: ClusterIP
+  port: 80
+
+# ---------- ustawienia aplikacji -> ConfigMap (envFrom we wszystkich kontenerach) ----------
+config:
+  dataDir: /data
+  posThreshold: "0.05"            # compound VADER >= 0.05 -> positive
+  negThreshold: "-0.05"           # compound VADER <= -0.05 -> negative
+  logEvery: "5000"                # co ile rekordów worker loguje postęp
+
+# ---------- magazyn współdzielony (PVC) ----------
+storage:
+  storageClassName: local-path    # domyślny provisioner w k3d/k3s
+  accessMode: ReadWriteOnce
+  size: 1Gi
+
+# ---------- pipeline (używane tylko przy renderJobs=true) ----------
+renderJobs: false
+runId: ""                         # identyfikator przebiegu, np. s1, b1732900000-p3-r1
+
+pipeline:
+  image:
+    tag: "1.0.0"                  # osobno od api.image.tag - aktualizacja usługi nie zmienia wykonawców
+  dataset: sample-p4              # nazwa zbioru na PVC: /data/datasets/<dataset>/
+  source: sample                  # sample | amazon
+  partitions: 4                   # = completions Indexed Job
+  parallelism: 2                  # ilu wykonawców naraz
+  backoffLimit: 6                 # ile nieudanych podów Job toleruje
+  workerSleepSeconds: 0           # sztuczne opóźnienie (tylko do demonstracji awarii na próbce)
+  expectedFile: ""                # jeśli ustawione, merge porównuje wynik z oczekiwanym
+  amazon:
+    categories: "All_Beauty,Digital_Music,Gift_Cards,Magazine_Subscriptions"
+    perCategory: 30000
+    seed: 42
+  workerResources:                # identyczne w obu profilach -> porównywalne pomiary
+    requests: {cpu: 500m, memory: 192Mi}
+    limits: {cpu: "1", memory: 256Mi}
+  prepareResources:
+    requests: {cpu: 250m, memory: 256Mi}
+    limits: {cpu: "1", memory: 768Mi}
+  mergeResources:
+    requests: {cpu: 100m, memory: 64Mi}
+    limits: {cpu: 500m, memory: 128Mi}

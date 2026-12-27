@@ -1,0 +1,53 @@
+19:49:53 start job.batch/process-s1
+19:50:02 ukończono job.batch/process-s1
+NAME                 READY   STATUS      RESTARTS   AGE   IP           NODE                   NOMINATED NODE   READINESS GATES
+process-s1-0-7xjcs   0/1     Completed   0          8s    10.42.4.8    k3d-pdm-mini-agent-0   <none>           <none>
+process-s1-1-qzmbl   0/1     Completed   0          8s    10.42.4.9    k3d-pdm-mini-agent-0   <none>           <none>
+process-s1-2-q4cgz   0/1     Completed   0          5s    10.42.4.10   k3d-pdm-mini-agent-0   <none>           <none>
+process-s1-3-tjz59   0/1     Completed   0          5s    10.42.4.11   k3d-pdm-mini-agent-0   <none>           <none>
+19:50:02 start job.batch/merge-s1
+2026-12-27T18:50:03 [merge-s1-tk95j] wynik zapisany
+{
+  "summary": {
+    "Books": {
+      "reviews": 8,
+      "positive_share": 0.5,
+      "negative_share": 0.25,
+      "neutral_share": 0.25,
+      "rating_positive_share": 0.625,
+      "agreement_with_rating": 0.875
+    },
+    "Electronics": {
+      "reviews": 6,
+      "positive_share": 0.3333,
+      "negative_share": 0.5,
+      "neutral_share": 0.1667,
+      "rating_positive_share": 0.5,
+      "agreement_with_rating": 0.8333
+    },
+    "Gift_Cards": {
+      "reviews": 3,
+      "positive_share": 0.3333,
+      "negative_share": 0.3333,
+      "neutral_share": 0.3333,
+      "rating_positive_share": 0.6667,
+      "agreement_with_rating": 0.6667
+    }
+  },
+  "invalid": {
+    "total": 5,
+    "by_reason": {
+      "bad_rating": 1,
+      "empty_text": 1,
+      "invalid_json": 1,
+      "missing_category": 1,
+      "missing_text": 1
+    }
+  }
+}
+RESULT_SHA256=113fd1acf7236b4618b991047fdeb1183ab17a90b25df2f95287b774e0e0f08e
+RECORDS_READ=22
+RECORDS_VALID=17
+MAX_CONCURRENCY=2
+WORK_SPAN_SECONDS=3.26
+2026-12-27T18:50:03 [merge-s1-tk95j] CHECK OK - wynik zgodny z /app/sample/expected.json

@@ -1,0 +1,4 @@
+NODE                    CPU   MEM
+k3d-pdm-mini-agent-0    10    9145028Ki
+k3d-pdm-mini-agent-1    10    9145028Ki
+k3d-pdm-mini-server-0   10    9145028Ki

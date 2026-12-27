@@ -1,0 +1,80 @@
+LAST SEEN   TYPE     REASON             OBJECT                                MESSAGE
+15s         Normal   Scheduled          pod/process-fail-1798403525-0-tkwsl   Successfully assigned pdm-sentiment/process-fail-1798403525-0-tkwsl to k3d-pdm-mini-agent-0
+6m51s       Normal   Scheduled          pod/process-fail-1798403129-3-wbv7q   Successfully assigned pdm-sentiment/process-fail-1798403129-3-wbv7q to k3d-pdm-mini-agent-0
+15s         Normal   Scheduled          pod/process-fail-1798403525-4-rmgxz   Successfully assigned pdm-sentiment/process-fail-1798403525-4-rmgxz to k3d-pdm-mini-agent-0
+15s         Normal   Scheduled          pod/process-fail-1798403525-3-wdj4m   Successfully assigned pdm-sentiment/process-fail-1798403525-3-wdj4m to k3d-pdm-mini-agent-0
+22s         Normal   Scheduled          pod/process-fail-1798403525-2-dp96s   Successfully assigned pdm-sentiment/process-fail-1798403525-2-dp96s to k3d-pdm-mini-agent-0
+22s         Normal   Scheduled          pod/process-fail-1798403525-1-xv8cb   Successfully assigned pdm-sentiment/process-fail-1798403525-1-xv8cb to k3d-pdm-mini-agent-0
+6m58s       Normal   Scheduled          pod/process-fail-1798403129-0-q6tw8   Successfully assigned pdm-sentiment/process-fail-1798403129-0-q6tw8 to k3d-pdm-mini-agent-0
+6m45s       Normal   Scheduled          pod/process-fail-1798403129-5-b767z   Successfully assigned pdm-sentiment/process-fail-1798403129-5-b767z to k3d-pdm-mini-agent-0
+9s          Normal   Scheduled          pod/process-fail-1798403525-5-vrjkf   Successfully assigned pdm-sentiment/process-fail-1798403525-5-vrjkf to k3d-pdm-mini-agent-0
+6m51s       Normal   Scheduled          pod/process-fail-1798403129-4-8czdb   Successfully assigned pdm-sentiment/process-fail-1798403129-4-8czdb to k3d-pdm-mini-agent-0
+6m58s       Normal   Scheduled          pod/process-fail-1798403129-1-wkz4x   Successfully assigned pdm-sentiment/process-fail-1798403129-1-wkz4x to k3d-pdm-mini-agent-0
+6m36s       Normal   Scheduled          pod/merge-fail-1798403129-rzkxj       Successfully assigned pdm-sentiment/merge-fail-1798403129-rzkxj to k3d-pdm-mini-agent-0
+6m51s       Normal   Scheduled          pod/process-fail-1798403129-0-n9dkl   Successfully assigned pdm-sentiment/process-fail-1798403129-0-n9dkl to k3d-pdm-mini-agent-0
+22s         Normal   Scheduled          pod/process-fail-1798403525-0-xc5z6   Successfully assigned pdm-sentiment/process-fail-1798403525-0-xc5z6 to k3d-pdm-mini-agent-0
+6m58s       Normal   Scheduled          pod/process-fail-1798403129-2-gh4pm   Successfully assigned pdm-sentiment/process-fail-1798403129-2-gh4pm to k3d-pdm-mini-agent-0
+6m59s       Normal   Pulled             pod/process-fail-1798403129-2-gh4pm   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+6m59s       Normal   Created            pod/process-fail-1798403129-2-gh4pm   Container created
+6m59s       Normal   Started            pod/process-fail-1798403129-2-gh4pm   Container started
+6m59s       Normal   SuccessfulCreate   job/process-fail-1798403129           Created pod: process-fail-1798403129-0-q6tw8
+6m59s       Normal   SuccessfulCreate   job/process-fail-1798403129           Created pod: process-fail-1798403129-1-wkz4x
+6m59s       Normal   SuccessfulCreate   job/process-fail-1798403129           Created pod: process-fail-1798403129-2-gh4pm
+6m58s       Normal   Started            pod/process-fail-1798403129-0-q6tw8   Container started
+6m58s       Normal   Created            pod/process-fail-1798403129-0-q6tw8   Container created
+6m58s       Normal   Pulled             pod/process-fail-1798403129-1-wkz4x   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+6m58s       Normal   Pulled             pod/process-fail-1798403129-0-q6tw8   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+6m58s       Normal   Created            pod/process-fail-1798403129-1-wkz4x   Container created
+6m58s       Normal   Started            pod/process-fail-1798403129-1-wkz4x   Container started
+6m52s       Normal   SuccessfulCreate   job/process-fail-1798403129           Created pod: process-fail-1798403129-0-n9dkl
+6m52s       Normal   SuccessfulCreate   job/process-fail-1798403129           Created pod: process-fail-1798403129-4-8czdb
+6m52s       Normal   SuccessfulCreate   job/process-fail-1798403129           Created pod: process-fail-1798403129-3-wbv7q
+6m51s       Normal   Created            pod/process-fail-1798403129-3-wbv7q   Container created
+6m51s       Normal   Started            pod/process-fail-1798403129-3-wbv7q   Container started
+6m51s       Normal   Started            pod/process-fail-1798403129-0-n9dkl   Container started
+6m51s       Normal   Created            pod/process-fail-1798403129-0-n9dkl   Container created
+6m51s       Normal   Pulled             pod/process-fail-1798403129-3-wbv7q   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+6m51s       Normal   Started            pod/process-fail-1798403129-4-8czdb   Container started
+6m51s       Normal   Pulled             pod/process-fail-1798403129-0-n9dkl   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+6m51s       Normal   Created            pod/process-fail-1798403129-4-8czdb   Container created
+6m51s       Normal   Pulled             pod/process-fail-1798403129-4-8czdb   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+6m46s       Normal   SuccessfulCreate   job/process-fail-1798403129           Created pod: process-fail-1798403129-5-b767z
+6m45s       Normal   Pulled             pod/process-fail-1798403129-5-b767z   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+6m45s       Normal   Started            pod/process-fail-1798403129-5-b767z   Container started
+6m45s       Normal   Created            pod/process-fail-1798403129-5-b767z   Container created
+6m39s       Normal   Completed          job/process-fail-1798403129           Job completed
+6m37s       Normal   SuccessfulCreate   job/merge-fail-1798403129             Created pod: merge-fail-1798403129-rzkxj
+6m36s       Normal   Pulled             pod/merge-fail-1798403129-rzkxj       Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+6m36s       Normal   Started            pod/merge-fail-1798403129-rzkxj       Container started
+6m36s       Normal   Created            pod/merge-fail-1798403129-rzkxj       Container created
+6m33s       Normal   Completed          job/merge-fail-1798403129             Job completed
+22s         Normal   Started            pod/process-fail-1798403525-2-dp96s   Container started
+22s         Normal   SuccessfulCreate   job/process-fail-1798403525           Created pod: process-fail-1798403525-2-dp96s
+22s         Normal   Pulled             pod/process-fail-1798403525-1-xv8cb   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+22s         Normal   Created            pod/process-fail-1798403525-1-xv8cb   Container created
+22s         Normal   Started            pod/process-fail-1798403525-1-xv8cb   Container started
+22s         Normal   SuccessfulCreate   job/process-fail-1798403525           Created pod: process-fail-1798403525-1-xv8cb
+22s         Normal   Pulled             pod/process-fail-1798403525-2-dp96s   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+22s         Normal   Created            pod/process-fail-1798403525-2-dp96s   Container created
+22s         Normal   Started            pod/process-fail-1798403525-0-xc5z6   Container started
+22s         Normal   Created            pod/process-fail-1798403525-0-xc5z6   Container created
+22s         Normal   SuccessfulCreate   job/process-fail-1798403525           Created pod: process-fail-1798403525-0-xc5z6
+22s         Normal   Pulled             pod/process-fail-1798403525-0-xc5z6   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+19s         Normal   Killing            pod/process-fail-1798403525-0-xc5z6   Stopping container worker
+16s         Normal   Started            pod/process-fail-1798403525-3-wdj4m   Container started
+16s         Normal   Pulled             pod/process-fail-1798403525-3-wdj4m   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+16s         Normal   Pulled             pod/process-fail-1798403525-4-rmgxz   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+16s         Normal   Created            pod/process-fail-1798403525-4-rmgxz   Container created
+16s         Normal   Started            pod/process-fail-1798403525-4-rmgxz   Container started
+16s         Normal   Created            pod/process-fail-1798403525-3-wdj4m   Container created
+16s         Normal   SuccessfulCreate   job/process-fail-1798403525           Created pod: process-fail-1798403525-3-wdj4m
+16s         Normal   SuccessfulCreate   job/process-fail-1798403525           Created pod: process-fail-1798403525-4-rmgxz
+16s         Normal   SuccessfulCreate   job/process-fail-1798403525           Created pod: process-fail-1798403525-0-tkwsl
+16s         Normal   Started            pod/process-fail-1798403525-0-tkwsl   Container started
+16s         Normal   Pulled             pod/process-fail-1798403525-0-tkwsl   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+16s         Normal   Created            pod/process-fail-1798403525-0-tkwsl   Container created
+9s          Normal   Started            pod/process-fail-1798403525-5-vrjkf   Container started
+9s          Normal   Created            pod/process-fail-1798403525-5-vrjkf   Container created
+9s          Normal   Pulled             pod/process-fail-1798403525-5-vrjkf   Container image "pdm-sentiment:1.0.0" already present on machine and can be accessed by the pod
+9s          Normal   SuccessfulCreate   job/process-fail-1798403525           Created pod: process-fail-1798403525-5-vrjkf
+2s          Normal   Completed          job/process-fail-1798403525           Job completed

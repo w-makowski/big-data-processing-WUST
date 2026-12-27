@@ -1,0 +1,6 @@
+Utworzono/istnieje: job.batch/prepare-amazon-120k-p6 - czekam na ukończenie...
+2026-12-27T19:22:43 [prepare-amazon-120k-p6-sdt56] pobieram 30000 pierwszych recenzji: https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/All_Beauty.jsonl.gz
+2026-12-27T19:22:45 [prepare-amazon-120k-p6-sdt56] pobieram 30000 pierwszych recenzji: https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Digital_Music.jsonl.gz
+2026-12-27T19:22:48 [prepare-amazon-120k-p6-sdt56] pobieram 30000 pierwszych recenzji: https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Gift_Cards.jsonl.gz
+2026-12-27T19:22:50 [prepare-amazon-120k-p6-sdt56] pobieram 30000 pierwszych recenzji: https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/Magazine_Subscriptions.jsonl.gz
+2026-12-27T19:22:52 [prepare-amazon-120k-p6-sdt56] gotowe: {"dataset": "amazon-120k-p6", "source": "amazon", "categories": ["All_Beauty", "Digital_Music", "Gift_Cards", "Magazine_Subscriptions"], "per_category": 30000, "seed": 42, "records": 120000, "partitions": 6, "partition_sizes": [20000, 20000, 20000, 20000, 20000, 20000], "bytes": 41041759, "partition_key": "zakres numerów rekordów (review_id) po deterministycznym tasowaniu"}

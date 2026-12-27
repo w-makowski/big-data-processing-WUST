@@ -1,0 +1,6 @@
+{{- if not .Values.renderJobs }}
+Usługa {{ include "sentiment.fullname" . }} (obraz {{ .Values.image.repository }}:{{ .Values.api.image.tag }}) wdrożona.
+Wynik:  kubectl -n {{ .Release.Namespace }} port-forward svc/{{ include "sentiment.fullname" . }} 8080:{{ .Values.service.port }}
+        curl -s http://127.0.0.1:8080/result
+Pipeline uruchamiasz skryptami z katalogu scripts/ (Joby nie należą do tego wydania).
+{{- end }}

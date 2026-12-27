@@ -1,0 +1,6 @@
+2026-12-27T20:32:13 [process-fail-1798403525-0] start run=fail-1798403525 partycja=0/6 zbiór=amazon-120k-p6
+2026-12-27T20:32:14 [process-fail-1798403525-0] przetworzono 5000 rekordów
+2026-12-27T20:32:15 [process-fail-1798403525-0] przetworzono 10000 rekordów
+2026-12-27T20:32:16 [process-fail-1798403525-0] przetworzono 15000 rekordów
+2026-12-27T20:32:17 [process-fail-1798403525-0] przetworzono 20000 rekordów
+2026-12-27T20:32:17 [process-fail-1798403525-0] koniec partycji 0: 20000 rekordów, 0 błędnych, 4.4s -> /data/runs/fail-1798403525/partials/part-00000.json

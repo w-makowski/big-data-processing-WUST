@@ -1,0 +1,7 @@
+NAME                              READY   STATUS      RESTARTS   AGE   IP           NODE                   NOMINATED NODE   READINESS GATES
+process-fail-1798403129-0-n9dkl   0/1     Completed   0          15s   10.42.4.62   k3d-pdm-mini-agent-0   <none>           <none>
+process-fail-1798403129-1-wkz4x   0/1     Completed   0          22s   10.42.4.58   k3d-pdm-mini-agent-0   <none>           <none>
+process-fail-1798403129-2-gh4pm   0/1     Completed   0          22s   10.42.4.57   k3d-pdm-mini-agent-0   <none>           <none>
+process-fail-1798403129-3-wbv7q   0/1     Completed   0          15s   10.42.4.60   k3d-pdm-mini-agent-0   <none>           <none>
+process-fail-1798403129-4-8czdb   0/1     Completed   0          15s   10.42.4.61   k3d-pdm-mini-agent-0   <none>           <none>
+process-fail-1798403129-5-b767z   0/1     Completed   0          9s    10.42.4.63   k3d-pdm-mini-agent-0   <none>           <none>

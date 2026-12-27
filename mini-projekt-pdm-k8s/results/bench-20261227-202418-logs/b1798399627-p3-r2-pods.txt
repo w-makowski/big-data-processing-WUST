@@ -1,0 +1,7 @@
+NAME                                READY   STATUS      RESTARTS   AGE   IP           NODE                   NOMINATED NODE   READINESS GATES
+process-b1798399627-p3-r2-0-lc6gd   0/1     Completed   0          21s   10.42.4.44   k3d-pdm-mini-agent-0   <none>           <none>
+process-b1798399627-p3-r2-1-hmnvz   0/1     Completed   0          21s   10.42.4.45   k3d-pdm-mini-agent-0   <none>           <none>
+process-b1798399627-p3-r2-2-9s2ml   0/1     Completed   0          21s   10.42.4.43   k3d-pdm-mini-agent-0   <none>           <none>
+process-b1798399627-p3-r2-3-cgpwz   0/1     Completed   0          14s   10.42.4.46   k3d-pdm-mini-agent-0   <none>           <none>
+process-b1798399627-p3-r2-4-q8vzm   0/1     Completed   0          14s   10.42.4.47   k3d-pdm-mini-agent-0   <none>           <none>
+process-b1798399627-p3-r2-5-7rl4p   0/1     Completed   0          13s   10.42.4.48   k3d-pdm-mini-agent-0   <none>           <none>
